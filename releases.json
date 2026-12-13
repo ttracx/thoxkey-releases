@@ -79,6 +79,42 @@
           "sha256": "e286de809733da4e7f76b9f8c6871d6ed70241bc76623a6009331ee65bfd15e4"
         }
       ]
+    },
+    {
+      "host": "windows",
+      "version": "0.4.2",
+      "tag": "start-windows-v0.4.2",
+      "published": "2026-11-10",
+      "release_url": "https://github.com/ttracx/thox-key/releases/tag/start-windows-v0.4.2",
+      "package_sha256": "33aad1be626277cf3f5f3e16fb1f8a927d55d4233af75b85cc0b2d3a00da4b0a",
+      "assets": [
+        {
+          "name": "Start-ThoxKey.exe",
+          "sha256": "a9f509bb5b5c1c2a87ee213a25b2f821fd8f3dc375c1ea2256ba4828e0e38abc"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "sha256": "602b17d931af14225955cd36035aa5f106874bd0b4355b3144770064224d5963"
+        }
+      ]
+    },
+    {
+      "host": "macos",
+      "version": "0.4.2",
+      "tag": "start-macos-v0.4.2",
+      "published": "2026-12-13",
+      "release_url": "https://github.com/ttracx/thox-key/releases/tag/start-macos-v0.4.2",
+      "package_sha256": "33aad1be626277cf3f5f3e16fb1f8a927d55d4233af75b85cc0b2d3a00da4b0a",
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "sha256": "adf8fa397508846422f0b8e261fe11a9fa5635ec86ea8cffe67cdad0d9dc6871"
+        },
+        {
+          "name": "ThoxKey-Start-0.4.2-7-macOS-arm64.zip",
+          "sha256": "c03594959402a8e89f9a0ccdf4d2bde4decea62221cfa1ae5d6d32afeb856d7a"
+        }
+      ]
     }
   ]
 }

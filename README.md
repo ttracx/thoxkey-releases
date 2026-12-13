@@ -17,6 +17,8 @@ https://raw.githubusercontent.com/ttracx/thoxkey-releases/main/releases.json
 
 | Version | Computer | Published (UTC) | Release page |
 |---|---|---|---|
+| 0.4.2 | macOS | 2026-12-13 | [start-macos-v0.4.2](https://github.com/ttracx/thox-key/releases/tag/start-macos-v0.4.2) |
+| 0.4.2 | Windows | 2026-11-10 | [start-windows-v0.4.2](https://github.com/ttracx/thox-key/releases/tag/start-windows-v0.4.2) |
 | 0.4.1 | Windows | 2026-11-10 | [start-windows-v0.4.1](https://github.com/ttracx/thox-key/releases/tag/start-windows-v0.4.1) |
 | 0.4.0 | Windows | 2026-11-09 | [start-windows-v0.4.0](https://github.com/ttracx/thox-key/releases/tag/start-windows-v0.4.0) |
 | 0.3.1 | Windows | 2026-11-08 | [start-windows-v0.3.1](https://github.com/ttracx/thox-key/releases/tag/start-windows-v0.3.1) |

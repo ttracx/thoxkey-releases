@@ -38,10 +38,9 @@ Never edit a published entry's checksums. If a release is withdrawn, remove its 
 
 - The release pages and files are in a private repository; only accounts with access can download them.
 - The list is not signed. Its integrity rests on GitHub HTTPS and on write access to this repository.
-- Windows is the only computer type listed so far.
+- The list includes Windows and macOS releases.
 - ThoxKey Start 0.4.1 and older cannot read the list; their first update is manual.
 
 ## Roadmap
 
-- Add `start-windows-v0.4.2` once its sealed package names this list (published 2026-11-10; package being resealed).
-- Add Linux and macOS entries when those releases are published.
+Add Linux entries when those releases are published.

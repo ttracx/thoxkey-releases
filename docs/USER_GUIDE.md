@@ -78,7 +78,7 @@ So any ThoxKey can check for updates without signing in to anything, and so anyo
 No. Its integrity rests on HTTPS to GitHub and on write access to this repository, which only THOX.ai holds. Each entry must point at a release page in `ttracx/thox-key`, and ThoxKey Start opens only `https` links on `github.com`.
 
 **Which computers are covered?**
-Windows releases are listed today. Linux and macOS entries appear when those releases are published.
+The list covers Windows and macOS. Linux entries will appear when those releases are published.
 
 **When does a new release appear?**
 After it is published and every checksum in its entry has been checked against the release's own files.
